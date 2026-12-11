@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow, noarchive, noimageindex" />
+  <meta name="description" content="Arnel Agusdan — MSP engineer: technical support, automation, and data engineering. HaloPSA ticketing, AI ticket triage & QA, and 20+ MSP platform integrations." />
+  <meta name="author" content="Arnel Agusdan" />
+  <meta name="color-scheme" content="dark light" />
+
+  <meta property="og:title" content="Arnel Agusdan — MSP Engineer · Support · Automation" />
+  <meta property="og:description" content="HaloPSA ticketing, AI ticket triage & QA, 20+ MSP platform integrations, and full-stack support tooling." />
+  <meta property="og:type" content="website" />
+
+  <title>Arnel Agusdan — MSP Engineer · Support · Automation</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230a0a0b'/><text x='50' y='71' font-size='62' font-family='monospace' font-weight='700' fill='%23ededed' text-anchor='middle'>a</text></svg>" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- scroll progress -->
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <!-- mouse spotlight -->
+  <div class="spotlight" id="spotlight" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="logo" aria-label="Home">arnel<span class="cursor-blink">_</span></a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#about" data-nav>about</a>
+        <a href="#experience" data-nav>experience</a>
+        <a href="#work" data-nav>work</a>
+        <a href="#stack" data-nav>stack</a>
+        <a href="#contact" data-nav>contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="cmdkBtn" class="icon-btn cmdk-btn" aria-label="Open command palette" title="Command palette (Ctrl/⌘ + K)"><span class="mono">⌘K</span></button>
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle theme" title="Toggle theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <button id="menuToggle" class="icon-btn menu-btn" aria-label="Menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <p class="mono eyebrow reveal">// msp engineer · support · automation · data</p>
+        <h1 class="hero-title reveal">Arnel Agusdan</h1>
+        <p class="hero-role reveal">
+          I build <span class="rotator" id="rotator" aria-live="polite">AI ticket-triage agents</span>
+        </p>
+        <p class="hero-text reveal">
+          Four years inside an MSP — fluent in HaloPSA and the MSP tool stack. I handle and triage
+          support tickets, write the documentation, and build the automations that make a support
+          team faster: AI triage, ticket-quality QA, and read-only, guardrailed tooling.
+        </p>
+        <div class="hero-cta reveal">
+          <a href="#work" class="btn btn-primary" data-magnetic>View work</a>
+          <a href="#contact" class="btn btn-ghost" data-magnetic>Contact</a>
+        </div>
+      </div>
+      <div class="scroll-hint reveal" aria-hidden="true">
+        <span class="mono">scroll</span>
+        <span class="scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+      <div class="container stats-grid">
+        <div class="stat reveal"><span class="stat-num" data-count="4" data-suffix="">0</span><span class="mono stat-label">years in MSP</span></div>
+        <div class="stat reveal"><span class="stat-num" data-count="20" data-suffix="+">0</span><span class="mono stat-label">platform integrations</span></div>
+        <div class="stat reveal"><span class="stat-num" data-count="8" data-suffix="+">0</span><span class="mono stat-label">apps &amp; agents</span></div>
+        <div class="stat reveal"><span class="stat-num" data-count="70" data-suffix="+">0</span><span class="mono stat-label">support tickets handled</span></div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="mono num">01</span> About</h2>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I've spent ~4 years inside a managed-service-provider platform company — living in
+              <strong>HaloPSA</strong> and the MSP tool stack. I handle and triage support tickets,
+              write the technical documentation, and chase down multi-tenant data, integration, and
+              sync issues until they're actually resolved.
+            </p>
+            <p>
+              I also build the tools that make a support team faster: AI agents that classify and
+              route tickets, a QA grader that scores ticket quality and coaches technicians, and
+              full-stack apps and CLIs that keep a human in control. Everything ships
+              <strong>read-only and safe by default</strong> — plans and previews before anything is written.
+            </p>
+            <p class="mono about-ethos">
+              &gt; own the ticket · document it · validate before you act · keep a human in the loop
+            </p>
+          </div>
+          <ul class="about-list reveal">
+            <li><span class="mono">—</span> HaloPSA ticketing, triage &amp; QA</li>
+            <li><span class="mono">—</span> Incident &amp; request handling + documentation</li>
+            <li><span class="mono">—</span> 20+ MSP platform integrations (M365, Kaseya, Veeam…)</li>
+            <li><span class="mono">—</span> AI agents for support &amp; data workflows</li>
+            <li><span class="mono">—</span> Full-stack apps &amp; CLIs (React / TypeScript)</li>
+            <li><span class="mono">—</span> SQL, multi-tenant warehouses &amp; safe tooling</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="mono num">02</span> Experience</h2>
+        <ol class="timeline">
+          <li class="tl-item reveal">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-body">
+              <div class="tl-head">
+                <h3 class="tl-role">Automation</h3>
+                <span class="mono tl-date">2026 — Present</span>
+              </div>
+              <p class="mono tl-org">MSPbots.ai</p>
+              <ul class="tl-points">
+                <li>Built an AI agent that triages the HaloPSA support queue every 5 minutes — classifying issue vs. request, routing to the right owner, and flagging duplicates.</li>
+                <li>Built an AI Ticket QA system that grades support tickets on a 12-rule / 6-domain quality rubric and coaches technicians, targeting ~85% agreement with human reviewers.</li>
+                <li>Took part in a support-team case-learning pilot — handled and documented live tickets per shift with verified outcomes.</li>
+                <li>Shipped full-stack tools (React / TypeScript, Docker): a BI dashboard migration app and a multi-tenant dataset-audit app plus CLI.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="tl-item reveal">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-body">
+              <div class="tl-head">
+                <h3 class="tl-role">Data Engineer</h3>
+                <span class="mono tl-date">Apr 2023 — Present</span>
+              </div>
+              <p class="mono tl-org">MSPbots.ai</p>
+              <ul class="tl-points">
+                <li>Resolved 70+ client HaloPSA tickets end-to-end — building, optimizing, and fixing multi-tenant datasets, dashboards, and reports with internal MSP tooling.</li>
+                <li>Built and maintained integrations across 20+ MSP platforms — Microsoft 365, Kaseya, Veeam, Ubiquiti UniFi, Fortinet, WatchGuard, SentinelOne, Huntress, 3CX and more — working each vendor's API and data model.</li>
+                <li>Diagnosed and fixed data-sync and integration failures across tenants; documented root causes and reusable troubleshooting techniques.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="tl-item reveal">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-body">
+              <div class="tl-head">
+                <h3 class="tl-role">Data Analyst <span class="tl-tag">Intern</span></h3>
+                <span class="mono tl-date">Nov 2022 — Apr 2023</span>
+              </div>
+              <p class="mono tl-org">MSPbots.ai</p>
+              <ul class="tl-points">
+                <li>Built reports and dashboards, and cleaned and validated data to support analysis.</li>
+                <li>Learned the data stack end-to-end, which led into the Data Engineer role.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Featured -->
+    <section id="work" class="section">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="mono num">03</span> Selected work</h2>
+
+        <!-- flagship -->
+        <article class="featured reveal" data-tilt>
+          <div class="featured-body">
+            <p class="mono featured-tag">★ flagship · AI agent · automation</p>
+            <h3 class="featured-title">AI Data-Engineering Agent &amp; Automation Suite</h3>
+            <p class="featured-desc">
+              An agentic system that turns a support ticket queue into <strong>validated data
+              work</strong>. It reads the triage queue on a schedule, classifies each ticket,
+              routes it to the right type and owner, drafts the read-only SQL dataset behind it,
+              and flags duplicates — then hands a human a plan to approve. Built around hard
+              guardrails: GET-only API clients, SELECT-only query validation, and dry-run output
+              instead of destructive writes.
+            </p>
+            <ul class="featured-points mono">
+              <li>→ Ticket triage &amp; classification every few minutes</li>
+              <li>→ Read-only by design — plans &amp; previews, never silent writes</li>
+              <li>→ Scheduled routines: queue watch, QA, task-ledger sync</li>
+              <li>→ Per-tenant SQL dataset generation at scale</li>
+            </ul>
+            <ul class="chips mono">
+              <li>Python</li><li>LLM agents</li><li>Halo PSA API</li><li>SQL</li><li>Task Scheduler / cron</li>
+            </ul>
+          </div>
+          <div class="featured-visual" aria-hidden="true">
+            <canvas id="pipeCanvas" width="420" height="300"></canvas>
+          </div>
+        </article>
+
+        <!-- filters -->
+        <div class="filters reveal" role="tablist" aria-label="Filter work">
+          <button class="filter is-active" data-filter="all">all</button>
+          <button class="filter" data-filter="web">full-stack</button>
+          <button class="filter" data-filter="data">data</button>
+          <button class="filter" data-filter="auto">automation</button>
+          <button class="filter" data-filter="tool">tooling</button>
+        </div>
+
+        <!-- grid rendered by JS -->
+        <div class="work-grid" id="workGrid"></div>
+      </div>
+    </section>
+
+    <!-- Stack -->
+    <section id="stack" class="section">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="mono num">04</span> Stack</h2>
+        <div class="stack-grid">
+          <div class="stack-col reveal">
+            <h3 class="mono">support &amp; MSP</h3>
+            <ul><li>HaloPSA</li><li>Ticketing · triage · QA</li><li>Incident &amp; request mgmt</li><li>Technical documentation</li></ul>
+          </div>
+          <div class="stack-col reveal">
+            <h3 class="mono">platforms</h3>
+            <ul><li>Microsoft 365</li><li>Kaseya · Veeam</li><li>UniFi · Fortinet · WatchGuard</li><li>SentinelOne · Huntress · 3CX</li></ul>
+          </div>
+          <div class="stack-col reveal">
+            <h3 class="mono">languages &amp; web</h3>
+            <ul><li>Python · SQL</li><li>TypeScript / Node</li><li>React · Hono</li><li>Docker · Postgres</li></ul>
+          </div>
+          <div class="stack-col reveal">
+            <h3 class="mono">automation &amp; AI</h3>
+            <ul><li>LLM agents (triage / QA)</li><li>Vendor REST APIs</li><li>Task Scheduler · cron</li><li>Staged releases &amp; rollback</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-contact">
+      <div class="container contact-inner">
+        <p class="mono eyebrow reveal">// 05 — what's next</p>
+        <h2 class="contact-title reveal">Let's talk.</h2>
+        <p class="contact-text reveal">
+          Open to MSP engineering roles — technical support, automation, and data engineering.
+          If you've got a ticket queue to tame or a workflow to automate, say hello.
+        </p>
+        <a href="mailto:agusdan.nell@gmail.com" class="btn btn-primary reveal" data-magnetic>agusdan.nell@gmail.com</a>
+        <div class="socials reveal">
+          <a href="#" aria-label="GitHub" title="GitHub"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
+          <a href="mailto:agusdan.nell@gmail.com" aria-label="Email" title="Email"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 5L2 7"></path></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="mono">© <span id="year"></span> Arnel Agusdan</span>
+      <span class="mono dim">built from scratch · no frameworks</span>
+    </div>
+  </footer>
+
+  <button id="toTop" class="to-top" aria-label="Back to top" title="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </button>
+
+  <!-- Command palette -->
+  <div class="cmdk" id="cmdk" hidden>
+    <div class="cmdk-backdrop" data-cmdk-close></div>
+    <div class="cmdk-panel" role="dialog" aria-modal="true" aria-label="Command palette">
+      <div class="cmdk-top">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input id="cmdkInput" class="cmdk-input" type="text" placeholder="Jump to a section or action…" autocomplete="off" aria-label="Command palette search" />
+        <span class="mono cmdk-esc">esc</span>
+      </div>
+      <ul class="cmdk-list" id="cmdkList" role="listbox"></ul>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
